@@ -8,7 +8,7 @@
 
 
 截图/视频素材：
-![](https://player.vimeo.com/video/41232552?h=34f7a81ef1)
+https://player.vimeo.com/video/41232552?h=34f7a81ef1
 
 
 
